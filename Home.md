@@ -1,1 +1,1 @@
-Welcome to the we-fist wiki!
+Welcome to the WifiProject wiki!
