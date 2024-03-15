@@ -18,26 +18,25 @@ Puissance de sortie de l'AP :
 
 ![](assets/Pasted%20image%2020240308143446.png)
 
-```
 Power : 22 dBm
--> Pour causes légal ; Descendu à 20db
+> Pour des causes légal, on les à descendu à 20dBm
 
-Heavy Wall : 22.792
-DryWall : 5,388
-Air : Max ~10m > -60,4 
-```
+Nos données :
+- Heavy Wall : 22.792
+- DryWall : 5,388
+- Air : Max ~10m > -60,4 
 
 #### Calcul
 Ce calcul est représenté par la flèche rouge sur le schéma
 ```
 Sortie AP : 20dBm
-Pertes air :  ~ -60
-Mur 1 : -23
-Mur 2 : -5
-Mur 3 : -5
-Total : -73
-Marge : -3
-Final : -76 dbm
+Pertes air :  ~ 60
+Mur 1 : 23
+Mur 2 : 5
+Mur 3 : 5
+Marge : 3
+Pertes totales : 60 + 23 + 5 + 5 + 3 = 96 dBm
+Final : 20 - 96 = 76 
 ```
 
 #### Sensibilité
@@ -49,11 +48,9 @@ Data Rate : 24 Mbps = -74 dbm
 ```
 
 #### Câblage
-```
 4x10m, 40m de câbles pour connecter a l'AP puis ensuite connecter a la console de jeu
 
-Adaptateur BKS
-```
+![image](https://github.com/CrazyKarpet/we-fist/assets/70370923/6d92c73c-c82b-46ef-84c9-571122ee2efe)
 
 ### Prix
 
