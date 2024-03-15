@@ -96,38 +96,13 @@ En tant qu’éducateur, Je veux pouvoir accéder en lecture en tout temps et to
 En tant qu’éducateur, Je veux que l’accès au Wifi ne soit pas possible entre minuit et 6 du matin, hormis les éducateurs Dans le but de favoriser le sommeil des résidants
 
 ### U6 - Log, 5
-SRC : https://help.ui.com/hc/en-us/articles/204959834-UniFi-Advanced-Logging-Information
+
 En tant qu’administrateur, Je veux pouvoir en cas d’abus de la connexion obtenir des logs qui a fait quoi quand. Tableau de bord utilisation de la bande passante par utilisateurs. Dans un but légal en cas de litige et dans le cas de troubleshooting
-
-> Dispo sur Ubiquiti ou alors srv a rajouter de manière théorique
-
-> General Logs
-> Each UniFi device stores additional logs in the following directory:
-/var/log/messages
-To view the live output, use the _tail_ command instead:
-tail -f /var/log/messages
-
-> Gateway Logs
-> RADIUS authentication logs are present in the **System Log** tab of UniFi Network. More advanced logs can found in the following directory of the UniFi gateway:  
-/var/log/freeradius/radius.log
+> Mettre un place un serveur proxy afin de garder une trace des accès de tout le monde
 
 
 ### U7 - Contrôle de bande passante, 3
-En tant qu’administrateur, Je veux pouvoir garantir que les accès au wifi soient faits avec les mêmes restrictions de bande passante que le filaire (Limitation en download et uplaod) Dans un but de garantir un accès à internet optimum
+En tant qu’administrateur, Je veux pouvoir garantir que les accès au wifi soient faits avec les mêmes restrictions de bande passante que le filaire (Limitation en download et uplaod) Dans un but de garantir un accès à internet optimum.
 
-> Limitation de la bade passante sur les Ubiquiti 
-> ## WiFi QoS
-
-Formerly referred to as _Bandwidth Profiles_, WiFi QoS provides a means of limiting wireless bandwidth, even without a UniFi gateway. They can be applied to an entire WiFi, or to individual wireless clients. WiFi QoS can be configured as follows:
-
-1. Navigate to _Settings > Profiles > WiFi QoS_ (formerly _Bandwidth Profile_).
-2. Create a new profile. 
-
-### Use With WiFi
-
-Navigate to _Settings > WiFi._ Enable WiFi QoS, and select the QoS profile.
-
-### Use With a Wireless Client
-
-Navigate to _Client Devices. S_elect a client, then _Settings_, and select the WiFi QoS profile.
+> Limité à 1200 k/bits
 
