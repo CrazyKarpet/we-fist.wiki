@@ -100,7 +100,7 @@ En tant qu’administrateur, Je veux pouvoir en cas d’abus de la connexion obt
 
 > Mettre un place un serveur proxy afin de garder une trace des accès de tout le monde
 
-![](assets/log.drawio.png)
+![](assets/log2.drawio.png)
 
 
 ### U7 - Contrôle de bande passante, 3
