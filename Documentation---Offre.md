@@ -75,62 +75,44 @@ Total : 362.80 CHF, a la date du 08.03.2024
 ## Users Stories
 
 ### U1 - Accès Wifi, 13 (poids)
-```
-En tant qu’utilisateur Je veux pouvoir connecter en Wifi mes équipements dans tout le bâtiment, salle de billard comprise, sur un seul SSID en donnant une seul fois mes identifiants de connexion (login-pass ou password uniquement). Les résidents arrivent et partent à des moments différents de l’année Dans le but d’accéder à Internet et aux ressources du NAS
+En tant qu’utilisateur Je veux pouvoir connecter en Wifi mes équipements dans tout le bâtiment, salle de billard comprise, sur un seul SSID en donnant une seul fois mes identifiants de connexion (login-pass ou password uniquement). Les résidents arrivent et partent à des moments différents de l’année Dans le but d’accéder à Internet et aux ressources du NAS,
 
-> 
-```
 ### U2 - Equipement filaire, 2
-```
 En tant que résidant Je veux pouvoir brancher ma console en filaire dans le salon Dans le but de pouvoir jouer ;-) avec un ping régulier
 
 > Câble a tirer dans les salons, pas besoin d'ajouter de prise
-```
 
 ### U3 - Installation, 3
-```
 En tant que propriétaire du bâtiment Je veux ne pas avoir à rajouter des prises informatiques et des prises électriques dans les salons pour brancher les antennes à un emplacement optimum Dans un but esthétique, financier et de manière à couvrir au mieux les zones nécessaires
 
 > Ubiquiti placés de manière stratégique dans le couloir afin de couvrir le plus de zone possible
 
 Ajouter dessin BKS
-```
 
 ### U4 - Supervision, 5
-```
 En tant qu’éducateur, Je veux pouvoir accéder en lecture en tout temps et tout lieu à la console de management des antennes Dans le but de vérifier le bon fonctionnement de l’infrastructure
 
->
-```
-
 ### U5 - Accès, 5
-```
 En tant qu’éducateur, Je veux que l’accès au Wifi ne soit pas possible entre minuit et 6 du matin, hormis les éducateurs Dans le but de favoriser le sommeil des résidants
-
->
-```
 
 ### U6 - Log, 5
 SRC : https://help.ui.com/hc/en-us/articles/204959834-UniFi-Advanced-Logging-Information
-```
 En tant qu’administrateur, Je veux pouvoir en cas d’abus de la connexion obtenir des logs qui a fait quoi quand. Tableau de bord utilisation de la bande passante par utilisateurs. Dans un but légal en cas de litige et dans le cas de troubleshooting
 
 > Dispo sur Ubiquiti ou alors srv a rajouter de manière théorique
 
 > General Logs
->> Each UniFi device stores additional logs in the following directory:
+> Each UniFi device stores additional logs in the following directory:
 /var/log/messages
 To view the live output, use the _tail_ command instead:
 tail -f /var/log/messages
 
 > Gateway Logs
->> RADIUS authentication logs are present in the **System Log** tab of UniFi Network. More advanced logs can found in the following directory of the UniFi gateway:  
+> RADIUS authentication logs are present in the **System Log** tab of UniFi Network. More advanced logs can found in the following directory of the UniFi gateway:  
 /var/log/freeradius/radius.log
 
-```
 
 ### U7 - Contrôle de bande passante, 3
-```
 En tant qu’administrateur, Je veux pouvoir garantir que les accès au wifi soient faits avec les mêmes restrictions de bande passante que le filaire (Limitation en download et uplaod) Dans un but de garantir un accès à internet optimum
 
 > Limitation de la bade passante sur les Ubiquiti 
@@ -148,5 +130,4 @@ Navigate to _Settings > WiFi._ Enable WiFi QoS, and select the QoS profile.
 ### Use With a Wireless Client
 
 Navigate to _Client Devices. S_elect a client, then _Settings_, and select the WiFi QoS profile.
-```
 
