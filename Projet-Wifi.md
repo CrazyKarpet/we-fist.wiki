@@ -51,38 +51,26 @@ Votre société de services doit mettre en place un couverture Wifi pour le bât
 ## Users Stories
 
 ### U1 - Accès Wifi, 13 (poids)
-```
-En tant qu’utilisateur Je veux pouvoir connecter en Wifi mes équipements dans tout le bâtiment, salle de billard comprise, sur un seul SSID en donnant une seul fois mes identifiants de connexion (login-pass ou password uniquement). Les résidents arrivent et partent à des moments différents de l’année Dans le but d’accéder à Internet et aux ressources du NAS
-```
+> En tant qu’utilisateur Je veux pouvoir connecter en Wifi mes équipements dans tout le bâtiment, salle de billard comprise, sur un seul SSID en donnant une seul fois mes identifiants de connexion (login-pass ou password uniquement). Les résidents arrivent et partent à des moments différents de l’année Dans le but d’accéder à Internet et aux ressources du NAS
+
 ### U2 - Equipement filaire, 2
-```
-En tant que résidant Je veux pouvoir brancher ma console en filaire dans le salon Dans le but de pouvoir jouer ;-) avec un ping régulier
-```
+> En tant que résidant Je veux pouvoir brancher ma console en filaire dans le salon Dans le but de pouvoir jouer ;-) avec un ping régulier
+
 
 ### U3 - Installation, 3
-```
-En tant que propriétaire du bâtiment Je veux ne pas avoir à rajouter des prises informatiques et des prises électriques dans les salons pour brancher les antennes à un emplacement optimum Dans un but esthétique, financier et de manière à couvrir au mieux les zones nécessaires
-```
+> En tant que propriétaire du bâtiment Je veux ne pas avoir à rajouter des prises informatiques et des prises électriques dans les salons pour brancher les antennes à un emplacement optimum Dans un but esthétique, financier et de manière à couvrir au mieux les zones nécessaires
 
 ### U4 - Supervision, 5
-```
-En tant qu’éducateur, Je veux pouvoir accéder en lecture en tout temps et tout lieu à la console de management des antennes Dans le but de vérifier le bon fonctionnement de l’infrastructure
-```
+> En tant qu’éducateur, Je veux pouvoir accéder en lecture en tout temps et tout lieu à la console de management des antennes Dans le but de vérifier le bon fonctionnement de l’infrastructure
 
 ### U5 - Accès, 5
-```
-En tant qu’éducateur, Je veux que l’accès au Wifi ne soit pas possible entre minuit et 6 du matin, hormis les éducateurs Dans le but de favoriser le sommeil des résidants
-```
+> En tant qu’éducateur, Je veux que l’accès au Wifi ne soit pas possible entre minuit et 6 du matin, hormis les éducateurs Dans le but de favoriser le sommeil des résidants
 
 ### U6 - Log, 5
-```
-En tant qu’administrateur, Je veux pouvoir en cas d’abus de la connexion obtenir des logs qui a fait quoi quand. Tableau de bord utilisation de la bande passante par utilisateurs. Dans un but légal en cas de litige et dans le cas de troubleshooting
-```
+> En tant qu’administrateur, Je veux pouvoir en cas d’abus de la connexion obtenir des logs qui a fait quoi quand. Tableau de bord utilisation de la bande passante par utilisateurs. Dans un but légal en cas de litige et dans le cas de troubleshooting
 
 ### U7 - Contrôle de bande passante, 3
-```
-En tant qu’administrateur, Je veux pouvoir garantir que les accès au wifi soient faits avec les mêmes restrictions de bande passante que le filaire (Limitation en download et uplaod) Dans un but de garantir un accès à internet optimum
-```
+> En tant qu’administrateur, Je veux pouvoir garantir que les accès au wifi soient faits avec les mêmes restrictions de bande passante que le filaire (Limitation en download et uplaod) Dans un but de garantir un accès à internet optimum
 
 ## Annexes
 
