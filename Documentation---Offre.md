@@ -56,7 +56,9 @@ Data Rate : 24 Mbps = -74 dbm
 
 #### AP et Câbles
 ![](assets/Pasted%20image%2020240308153025.png)
-Total : 362.80 CHF, a la date du 08.03.2024
+![](assets/image.png)
+
+Total : 396,3 CHF, a la date du 08.03.2024
 ### Licences
 - Unifi Ubiquiti n'a pas de licences
 ### Matériel
@@ -101,5 +103,5 @@ En tant qu’administrateur, Je veux pouvoir en cas d’abus de la connexion obt
 ### U7 - Contrôle de bande passante, 3
 En tant qu’administrateur, Je veux pouvoir garantir que les accès au wifi soient faits avec les mêmes restrictions de bande passante que le filaire (Limitation en download et uplaod) Dans un but de garantir un accès à internet optimum.
 
-> Limité à 1200 k/bits
+> Limité à 10 Mb/s
 
