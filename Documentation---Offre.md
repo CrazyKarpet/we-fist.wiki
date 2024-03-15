@@ -86,7 +86,7 @@ En tant que propriétaire du bâtiment Je veux ne pas avoir à rajouter des pris
 
 > Ubiquiti placés de manière stratégique dans le couloir afin de couvrir le plus de zone possible
 
-Ajouter dessin BKS
+![](assets/Pasted%20image%2020240315144508.png)
 
 ### U4 - Supervision, 5
 En tant qu’éducateur, Je veux pouvoir accéder en lecture en tout temps et tout lieu à la console de management des antennes Dans le but de vérifier le bon fonctionnement de l’infrastructure
