@@ -100,6 +100,9 @@ En tant qu’administrateur, Je veux pouvoir en cas d’abus de la connexion obt
 
 > Mettre un place un serveur proxy afin de garder une trace des accès de tout le monde
 
+![image](https://github.com/CrazyKarpet/we-fist/assets/70370923/034dabd2-e9a0-42b1-9192-b54231e194dd)
+
+
 ### U7 - Contrôle de bande passante, 3
 En tant qu’administrateur, Je veux pouvoir garantir que les accès au wifi soient faits avec les mêmes restrictions de bande passante que le filaire (Limitation en download et uplaod) Dans un but de garantir un accès à internet optimum.
 
