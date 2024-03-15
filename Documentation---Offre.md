@@ -79,7 +79,7 @@ En tant qu’utilisateur Je veux pouvoir connecter en Wifi mes équipements dans
 ### U2 - Equipement filaire, 2
 En tant que résidant Je veux pouvoir brancher ma console en filaire dans le salon Dans le but de pouvoir jouer ;-) avec un ping régulier
 
-> Câble a tirer dans les salons, pas besoin d'ajouter de prise
+> Câble a tirer depuis l'AP dans les salons, pas besoin d'ajouter de prise
 
 ### U3 - Installation, 3
 En tant que propriétaire du bâtiment Je veux ne pas avoir à rajouter des prises informatiques et des prises électriques dans les salons pour brancher les antennes à un emplacement optimum Dans un but esthétique, financier et de manière à couvrir au mieux les zones nécessaires
