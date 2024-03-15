@@ -7,7 +7,7 @@ Dans le cadre de ce projet, votre mission consistera à analyser la situation ac
 
 ### Schéma logique
 
-![](../we-fist/schema/wifi.drawio2.png)
+![image](https://github.com/CrazyKarpet/we-fist/assets/70370923/51757b56-972c-4188-9761-d90e5c3615e0)
 
 ### Schéma physique
 
