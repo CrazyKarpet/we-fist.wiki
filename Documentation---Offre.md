@@ -36,7 +36,7 @@ Mur 2 : 5
 Mur 3 : 5
 Marge : 3
 Pertes totales : 60 + 23 + 5 + 5 + 3 = 96 dBm
-Final : 20 - 96 = 76 
+Final : 20 - 96 = -76 
 ```
 
 #### Sensibilité
