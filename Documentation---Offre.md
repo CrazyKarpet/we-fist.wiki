@@ -74,7 +74,7 @@ Total : 396,3 CHF, a la date du 08.03.2024
 ## Users Stories
 
 ### U1 - Accès Wifi, 13 (poids)
-En tant qu’utilisateur Je veux pouvoir connecter en Wifi mes équipements dans tout le bâtiment, salle de billard comprise, sur un seul SSID en donnant une seul fois mes identifiants de connexion (login-pass ou password uniquement). Les résidents arrivent et partent à des moments différents de l’année Dans le but d’accéder à Internet et aux ressources du NAS,
+En tant qu’utilisateur Je veux pouvoir connecter en Wifi mes équipements dans tout le bâtiment, salle de billard comprise, sur un seul SSID en donnant une seul fois mes identifiants de connexion (login-pass ou password uniquement). Les résidents arrivent et partent à des moments différents de l’année Dans le but d’accéder à Internet et aux ressources du NAS.
 
 ### U2 - Equipement filaire, 2
 En tant que résidant Je veux pouvoir brancher ma console en filaire dans le salon Dans le but de pouvoir jouer ;-) avec un ping régulier
