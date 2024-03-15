@@ -7,7 +7,7 @@ Dans le cadre de ce projet, votre mission consistera à analyser la situation ac
 
 ### Schéma logique
 
-![image](https://github.com/CrazyKarpet/we-fist/assets/70370923/51757b56-972c-4188-9761-d90e5c3615e0)
+![](assets/wifi.drawio.png)
 
 ### Schéma physique
 
@@ -100,7 +100,7 @@ En tant qu’administrateur, Je veux pouvoir en cas d’abus de la connexion obt
 
 > Mettre un place un serveur proxy afin de garder une trace des accès de tout le monde
 
-![image](https://github.com/CrazyKarpet/we-fist/assets/70370923/034dabd2-e9a0-42b1-9192-b54231e194dd)
+![](assets/log.drawio.png)
 
 
 ### U7 - Contrôle de bande passante, 3
