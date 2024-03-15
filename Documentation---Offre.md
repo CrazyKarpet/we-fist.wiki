@@ -97,6 +97,7 @@ En tant qu’éducateur, Je veux que l’accès au Wifi ne soit pas possible ent
 ### U6 - Log, 5
 
 En tant qu’administrateur, Je veux pouvoir en cas d’abus de la connexion obtenir des logs qui a fait quoi quand. Tableau de bord utilisation de la bande passante par utilisateurs. Dans un but légal en cas de litige et dans le cas de troubleshooting
+
 > Mettre un place un serveur proxy afin de garder une trace des accès de tout le monde
 
 
