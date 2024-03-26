@@ -2,7 +2,8 @@
 ![](assets/Pasted%20image%2020240326105704.png)
 ![image](https://github.com/CrazyKarpet/we-fist/assets/48351164/4d002e12-6793-4bb5-8f11-016f753d355f)
 
-``` Thèmes 
+``` 
+Thèmes 
 ##  Wifi PSK
 ##  DistributionCertAuto
 ##  Autentification 802.1x
@@ -372,14 +373,19 @@ Utiliser les équipements IPSec pass-through
 ### Direct Access IPv4 ou IPv6
 
 Utilisation de VPN de manière totalement transparente pour l’utilisateur
-Pas de configuration particulière dans les firewalls et/ou proxies
+Pas de configuration particulière dans les firewalls et/ou proxy
 ![image-20240306112458388](./assets/image-20240306112458388.png)
 
 ### Inspection profonde
 ```
-https n'est pas visible dans un proxy 
+Problème : https n'est pas visible quand il passe dans un proxy 
 
-génère un certif a chaque fois que on accédé a un nouveau site
+Solution : Inspection profonde 
+
+Avoir une Root-CA locale qui genère un certificat pour le site web que on essaye d'accéder pour que quand il passe dans le router/proxy il soit dechiffré
+Il y a donc un échange de clés qui ce fait des 2 côtés du proxy
+
+Ce certificat local est generé a chaque fois que l'utilisateur accéde a un nouveau site web/change d'url
 ```
 
-
+![](assets/20240320_122503.jpg)
