@@ -2,7 +2,7 @@
 ![](assets/Pasted%20image%2020240326105704.png)
 ![image](https://github.com/CrazyKarpet/we-fist/assets/48351164/4d002e12-6793-4bb5-8f11-016f753d355f)
 
-``` 
+```
 Thèmes
 ## Wifi PSK
 ## DistributionCertAuto
