@@ -3,7 +3,7 @@
 ![image](https://github.com/CrazyKarpet/we-fist/assets/48351164/4d002e12-6793-4bb5-8f11-016f753d355f)
 
 ``` 
-Thèmes 
+Thèmes
 ## Wifi PSK
 ## DistributionCertAuto
 ## Autentification 802.1x
@@ -89,8 +89,11 @@ Enfin, le SSID et le BSSID ont des implications différentes en termes de sécur
 
 #### ESSID
 Un ESSID (Extended Service Set IDentifier) est un ensemble de points d'accès (ou de points d'accès virtuels) partageant le même SSID.
+Un réseau sans fil typique comprend plus d'un point d'accès afin de couvrir des zones géographiques plus étendues que celles pouvant être desservies par un seul point d'accès. 
 
-Un réseau sans fil typique comprend plus d'un point d'accès afin de couvrir des zones géographiques plus étendues que celles pouvant être desservies par un seul point d'accès. Lorsque les clients se déplacent dans le réseau sans fil, la puissance de leur connexion sans fil diminue à mesure qu'ils s'éloignent d'un point d'accès (AP1) et augmente à mesure qu'ils se rapprochent d'un autre point d'accès (AP2). Si AP1 et AP2 se trouvent sur le même ESSID (par exemple, SonicWall) et que les (V)AP partagent le même SSID et les mêmes configurations de sécurité, le client peut passer de l'un à l'autre. Ce processus d'itinérance est contrôlé par le matériel et le pilote du client sans fil, de sorte que le comportement d'itinérance peut varier d'un client à l'autre, mais il dépend généralement de la puissance du signal de chaque AP au sein d'un ESSID.
+Lorsque les clients se déplacent dans le réseau sans fil, la puissance de leur connexion sans fil diminue à mesure qu'ils s'éloignent d'un point d'accès (AP1) et augmente à mesure qu'ils se rapprochent d'un autre point d'accès (AP2). 
+
+Si AP1 et AP2 se trouvent sur le même ESSID et que les (V)AP partagent le même SSID et les mêmes configurations de sécurité, le client peut passer de l'un à l'autre. Ce processus d'itinérance est contrôlé par le matériel et le pilote du client sans fil, de sorte que le comportement d'itinérance peut varier d'un client à l'autre, mais il dépend généralement de la puissance du signal de chaque AP au sein d'un ESSID.
 
 ### 802.1X
 
@@ -146,13 +149,17 @@ Si on a des canaux qui ce chevauchent on a des interférences = perte de vitesse
 #### Grandeurs
 - Gain sortie de l’AP (référence 1mW)
   - dBm = 10 log (puissance sortie en W/1mW)
+
 - Perte dans les câbles
   - dB/m négatif, donnée du constructeur
+
 - Amplification d’une antenne
   - dBi en référence à une antenne isotropique
   - isotropique = antenne théorique
+
 - Affaiblissement dans un milieu (généralement l’air)
   - dB négatif, formule de Friis
+
 - Sensibilité
   - dB généralement négatif (niveau du signal reçu)
 
@@ -167,7 +174,7 @@ Si on a des canaux qui ce chevauchent on a des interférences = perte de vitesse
 
 ![image-20240209141418768](./assets/image-20240209141418768.png)
 
-Site pour effectuer les différents calculs
+Site pour effectuer les différents calculs, atténuation dans l'air sur le site web (Formule de Friss)
 http://www.swisswireless.org/wlan_calc_fr.html
 
 #### Sensibilité au niveau du signal reçu
@@ -242,7 +249,7 @@ Solution idéale : Diminuer la puissance de sortie de l'AP
 ![](assets/Pasted%20image%2020240223143227.png)
 
 ```
-**2,4 GHz**
+- 2,4 GHz
 
 Rate : 450Mbps
 Power : 22 dBm
@@ -279,9 +286,9 @@ Specs du PC HP
 ```
 Donc : -69dBm => 150 Mbits/sec
 
-ça passe comme connexion
+C'est OK comme connexion
 
-**5 GHz**
+- 5 GHz
 
 Sortie AP : 20dBm
 Pertes air : -65dBm
@@ -293,7 +300,7 @@ Final : -98dbm
 
 ça passe pas, min -90dBm
 
-: Règle génerale 
+Règle génerale 
 -> 2,4 GHz : Passe max 3 murs ~
 -> 5 GHz : Passe max 1 mur ~
 ```
