@@ -4,12 +4,12 @@
 
 ``` 
 Thèmes 
-##  Wifi PSK
-##  DistributionCertAuto
-##  Autentification 802.1x
-##  CalculInfra
-##  PortailCaptif
-##  Type de VPN 
+## Wifi PSK
+## DistributionCertAuto
+## Autentification 802.1x
+## CalculInfra
+## PortailCaptif
+## Type de VPN 
 ## Topologie WIFI
 ## SSID ? BSSID? etc
 ## Chiffrement WPA WPA-2 WEP
@@ -61,7 +61,36 @@ Thèmes
 - WPA2-Enterprise (802.1X)
 - WPA3 et WPA3 entreprise (isolation automatique)
 
-> Expliquer les acronymes ? 
+#### SSID et BSSID
+SSID = Service Set Identifier 
+BSSID = Basic Service Set Identifier 
+##### SSID 
+Le SSID est un identifiant de couche 3 qui est utilisé pour identifier un réseau sans fil. 
+- Il est généralement constitué d'une chaîne de caractères alphanumériques qui est configurée par l'administrateur du réseau. 
+Le SSID permet aux dispositifs sans fil de se connecter à un réseau spécifique. Lorsqu'un dispositif sans fil se connecte à un réseau, il utilise le SSID pour identifier le réseau. 
+Un seul AP peut avoir différents SSID, ce n'est pas un identifiant unique.
+
+##### BSSID
+Le BSSID, en revanche, est un identifiant de couche 2 qui est utilisé pour identifier de manière unique un point d'accès sans fil (AP) au sein d'un réseau sans fil.
+Le BSSID est déterminé par l'adresse MAC de l'AP. Chaque AP a un BSSID unique qui est utilisé pour permettre aux dispositifs sans fil de se connecter et de communiquer avec l'AP.
+
+##### Différences
+La principale différence entre le SSID et le BSSID est leur fonction dans les réseaux sans fil. 
+Le SSID est utilisé pour identifier un réseau sans fil, le SSID est un identifiant de couche 3
+Le BSSID est utilisé pour identifier de manière unique un AP dans un réseau sans fil. Le BSSID est un identifiant de couche 2.
+
+Le SSID est utilisé par les dispositifs sans fil pour se connecter à un réseau, tandis que le BSSID est utilisé pour permettre aux dispositifs sans fil de communiquer avec l'AP.
+
+Une autre différence importante entre le SSID et le BSSID est leur portée. Le SSID est diffusé à tous les dispositifs sans fil à portée du réseau, tandis que le BSSID est uniquement visible par les dispositifs sans fil qui sont à portée de l'AP. Cela signifie que le SSID peut être utilisé pour identifier un réseau sans fil à distance, tandis que le BSSID ne peut être utilisé que pour identifier un AP à proximité.
+
+Enfin, le SSID et le BSSID ont des implications différentes en termes de sécurité. Bien que le SSID puisse être caché pour empêcher les dispositifs non autorisés de détecter le réseau, il est facilement visible par les dispositifs qui ont déjà été autorisés à se connecter au réseau. Le BSSID, en revanche, est plus difficile à intercepter et peut être utilisé pour renforcer la sécurité du réseau.
+###### Exemple 
+![](assets/Pasted%20image%2020240326131641.png)
+
+#### ESSID
+Un ESSID (Extended Service Set IDentifier) est un ensemble de points d'accès (ou de points d'accès virtuels) partageant le même SSID.
+
+Un réseau sans fil typique comprend plus d'un point d'accès afin de couvrir des zones géographiques plus étendues que celles pouvant être desservies par un seul point d'accès. Lorsque les clients se déplacent dans le réseau sans fil, la puissance de leur connexion sans fil diminue à mesure qu'ils s'éloignent d'un point d'accès (AP1) et augmente à mesure qu'ils se rapprochent d'un autre point d'accès (AP2). Si AP1 et AP2 se trouvent sur le même ESSID (par exemple, SonicWall) et que les (V)AP partagent le même SSID et les mêmes configurations de sécurité, le client peut passer de l'un à l'autre. Ce processus d'itinérance est contrôlé par le matériel et le pilote du client sans fil, de sorte que le comportement d'itinérance peut varier d'un client à l'autre, mais il dépend généralement de la puissance du signal de chaque AP au sein d'un ESSID.
 
 ### 802.1X
 
