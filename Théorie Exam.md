@@ -349,7 +349,21 @@ Actuellement les contrôleurs ont les 2, mais comprendre a quel moment c'est id�
 **Définition** : Un portail captif est un élément matériel ou software qui vient s’intégrer dans votre réseau et qui, pour chaque nouvelle connexion va rediriger les utilisateurs vers une page d’accueil ou ils devront entrer un nom d’utilisateur et un mot de passe.
 
 ### Différence entre Portail Captif et SSO ?
+> Réponse chatgpt
 
+Un portail captif et un SSO (Single Sign-On) sont deux concepts différents mais souvent utilisés dans des contextes similaires pour simplifier l'accès aux ressources numériques. Voici les différences principales :
+
+1. **Portail Captif :**
+    
+    - Un portail captif est un système utilisé dans les réseaux sans fil où, lorsqu'un utilisateur se connecte à un réseau Wi-Fi ou filaire, il est redirigé vers une page d'authentification où il doit saisir ses informations d'identification (nom d'utilisateur, mot de passe, etc.) ou accepter des conditions d'utilisation avant d'accéder à Internet.
+    - Il est souvent utilisé dans les environnements publics comme les cafés, les hôtels, les aéroports, etc., pour contrôler l'accès à Internet et pour des raisons de sécurité et de gestion du réseau.
+2. **SSO (Single Sign-On) :**
+    
+    - Le SSO est une méthode d'authentification qui permet à un utilisateur de se connecter une seule fois avec ses identifiants (nom d'utilisateur et mot de passe) et d'accéder à plusieurs systèmes ou applications sans avoir à se reconnecter à chaque fois.
+    - Il est utilisé dans les entreprises et les organisations pour simplifier l'accès aux divers systèmes et applications auxquels les utilisateurs ont besoin d'accéder dans le cadre de leurs activités quotidiennes.
+    - Le SSO peut être mis en œuvre à l'aide de protocoles tels que SAML (Security Assertion Markup Language), OAuth, OpenID Connect, etc.
+
+En résumé, un portail captif est généralement utilisé pour contrôler l'accès à un réseau, tandis que le SSO est utilisé pour simplifier l'authentification des utilisateurs à travers différents systèmes et applications.
 
 
 ### VPN
